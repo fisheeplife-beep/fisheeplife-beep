@@ -29,6 +29,7 @@
 | [cn-deploy-codex-security](https://github.com/fisheeplife-beep/cn-deploy-codex-security) | Codex Security | CLI / CI 安全扫描中文部署配套 |
 | [cn-deploy-openbot](https://github.com/fisheeplife-beep/cn-deploy-openbot) | OpenBot | 自托管 AI 同事工作区中文部署配套 |
 | [cn-deploy-arcane](https://github.com/fisheeplife-beep/cn-deploy-arcane) | Arcane | Docker / Compose 管理面板（含 v2→v3 迁移）中文部署配套 |
+| [cn-deploy-opensre](https://github.com/fisheeplife-beep/cn-deploy-opensre) | OpenSRE | 自托管 CI/CD 可靠性 Agent 中文部署配套 |
 | [cn-deploy-multitalk](https://github.com/fisheeplife-beep/cn-deploy-multitalk) | MultiTalk | AI 短剧多人对话镜头 / 口型 |
 | [cn-deploy-infinitetalk](https://github.com/fisheeplife-beep/cn-deploy-infinitetalk) | InfiniteTalk | AI 短剧长对白口型 / 说话镜头 |
 | [cn-deploy-latentsync](https://github.com/fisheeplife-beep/cn-deploy-latentsync) | LatentSync | AI 短剧成片后期修口型 |
