@@ -32,6 +32,7 @@
 | [cn-deploy-opensre](https://github.com/fisheeplife-beep/cn-deploy-opensre) | OpenSRE | 自托管 CI/CD 可靠性 Agent 中文部署配套 |
 | [cn-deploy-gbrain](https://github.com/fisheeplife-beep/cn-deploy-gbrain) | GBrain | 自托管 Agent 记忆层 / MCP 中文部署配套 |
 | [cn-deploy-basalt](https://github.com/fisheeplife-beep/cn-deploy-basalt) | Basalt | NVIDIA Blackwell 本地推理引擎（OpenAI/Anthropic 兼容）中文部署配套 |
+| [cn-deploy-magnitude](https://github.com/fisheeplife-beep/cn-deploy-magnitude) | Magnitude | 本地推理引擎（GPU/RAM/SSD；桌面/CLI/Docker）中文部署配套 |
 | [cn-deploy-multitalk](https://github.com/fisheeplife-beep/cn-deploy-multitalk) | MultiTalk | AI 短剧多人对话镜头 / 口型 |
 | [cn-deploy-infinitetalk](https://github.com/fisheeplife-beep/cn-deploy-infinitetalk) | InfiniteTalk | AI 短剧长对白口型 / 说话镜头 |
 | [cn-deploy-latentsync](https://github.com/fisheeplife-beep/cn-deploy-latentsync) | LatentSync | AI 短剧成片后期修口型 |
