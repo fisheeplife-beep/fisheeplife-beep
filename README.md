@@ -10,6 +10,7 @@
 |------|--------|
 | [cn-deploy-doctor](https://github.com/fisheeplife-beep/cn-deploy-doctor) | 国内环境一键部署体检（Docker / 网络 / 镜像 / GPU / 端口） |
 | [trending-gap-radar](https://github.com/fisheeplife-beep/trending-gap-radar) | 热门仓「中文部署资料缺口」选题雷达 |
+| [local-engine-picker](https://github.com/fisheeplife-beep/local-engine-picker) | 按系统/显卡推荐本地推理引擎（钉版 + 过时命令） |
 
 #### 配套仓
 
